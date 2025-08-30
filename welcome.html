@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome | CatchTheScam</title>
+  <style>
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      color: #fff;
+      text-align: center;
+      position: relative;
+    }
+
+    
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background:#2a532d;
+      z-index: 0;
+    }
+
+    .welcome-box {
+      position: relative;
+      z-index: 1;
+      padding: 40px 30px;
+      border-radius: 20px;
+      background: rgb(0, 0, 0);
+      backdrop-filter: blur(5px);
+      box-shadow: 0 0 20px rgb(19, 15, 15);
+      max-width: 700px;
+    }
+
+    .logo {
+      font-size: 3rem;
+      font-weight: bold;
+      color:  #57ec64;
+      text-transform: uppercase;
+      margin-bottom: 15px;
+      animation: flicker 2.5s infinite alternate;
+    }
+
+    @keyframes flicker {
+      0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% {
+        opacity: 1;
+        text-shadow: 
+          0 0 5px #57ec64,
+          0 0 10px #57ec64,
+          0 0 20px #57ec64,
+          0 0 40px #57ec64;
+      }
+      20%, 24%, 55% {
+        opacity: 0.3;
+        text-shadow: none;
+      }
+    }
+
+    .welcome-box p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+      line-height: 1.6;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 30px;
+      background:  #57ec64;
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 30px;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #fff;
+      color: #3e519c;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="welcome-box">
+    <h1 class="logo">CatchTheScam</h1>
+    <p>
+      Welcome to our Phishing Awareness Portal.  
+      Learn how to spot scams, protect yourself, and challenge your knowledge with interactive quizzes.  
+    </p>
+    <a href="hompage.html" class="btn">Enter Site</a>
+  </div>
+</body>
+</html>
